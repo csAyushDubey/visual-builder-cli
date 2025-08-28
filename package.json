@@ -1,0 +1,37 @@
+{
+  "name": "@contentstack/visual-builder-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for managing Contentstack Visual Builder configurations",
+  "main": "index.js",
+  "bin": {
+    "visual-builder": "./bin/visual-builder.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "contentstack",
+    "visual-builder", 
+    "cli",
+    "config",
+    "configuration",
+    "tool"
+  ],
+  "author": "Ayush Dubey",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/csAyushDubey/visual-builder-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/csAyushDubey/visual-builder-cli/issues"
+  },
+  "homepage": "https://github.com/csAyushDubey/visual-builder-cli#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ]
+}

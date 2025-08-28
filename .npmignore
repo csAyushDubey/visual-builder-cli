@@ -1,0 +1,23 @@
+# Don't publish these to npm
+.git/
+.gitignore
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Development files
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+.nyc_output
+
+# Only include what's needed
+!bin/
+!configs/
+!README.md
+!package.json
